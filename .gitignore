@@ -1,0 +1,16 @@
+# Frontend dependencies and builds
+frontend/node_modules/
+frontend/dist/
+
+# Backend local environment and generated files
+backend/.venv/
+backend/instance/*.db
+backend/app/**/__pycache__/
+backend/app/**/*.pyc
+
+# Logs and local machine files
+logs/
+*.log
+*.err
+.DS_Store
+Thumbs.db
